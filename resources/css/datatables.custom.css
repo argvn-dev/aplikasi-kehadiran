@@ -1,0 +1,39 @@
+/* Simple table responsiveness without conflicts */
+#table-wrapper {
+    width: 100%;
+}
+
+#responsive-table {
+    width: 100%;
+    min-width: 100%;
+}
+
+#responsive-table thead th,
+.dataTable thead th {
+    color: rgb(55 65 81);
+}
+
+.dark #responsive-table thead th,
+.dark .dataTable thead th {
+    color: rgb(209 213 219);
+}
+
+#responsive-table th.tenant-column,
+#responsive-table td.tenant-column,
+.dataTable th.tenant-column,
+.dataTable td.tenant-column {
+    width: 180px;
+    max-width: 180px;
+}
+
+.dataTables_wrapper td.dataTables_empty {
+    text-align: center !important;
+}
+
+.dataTables_wrapper .dt-language-message {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
